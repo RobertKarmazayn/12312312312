@@ -1,4 +1,4 @@
-\<div align="center">
+<div align="center">
 
 <strong>РОССИЙСКИЙ УНИВЕРСИТЕТ ДРУЖБЫ НАРОДОВ</strong>
 
@@ -45,6 +45,7 @@
 <div align="center"><strong>Москва, 2026</strong></div>
 
 ---
+
 
 # Лабораторная работа № 5
 
